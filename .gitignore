@@ -1,0 +1,19 @@
+# Dependencies and build output
+node_modules/
+.next/
+.swc/
+out/
+build/
+next-env.d.ts
+*.tsbuildinfo
+
+# Secrets and local database
+.env*
+/pocketbase
+pb_data/
+
+# System files
+.DS_Store
+
+pb_data/
+.DS_Store
